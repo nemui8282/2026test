@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
+  
 <head>
   <meta charset="UTF-8">
   <title>Vibration Button</title>
@@ -28,10 +29,12 @@
     }
   </style>
 </head>
+  
 <body>
 
 <button id="vibeBtn">押してる間 振動</button>
-
+  
+//////////////////////////////////////////////
 <script>
   const btn = document.getElementById("vibeBtn");
   let vibrating = false;
@@ -43,8 +46,8 @@
     // 100ms振動 → 0ms休止 をループ
     const loop = () => {
       if (!vibrating) return;
-      navigator.vibrate(100);
-      setTimeout(loop, 100);
+      navigator.vibrate(500);
+      setTimeout(loop, 200);
     };
     loop();
   }
@@ -65,3 +68,4 @@
 
 </body>
 </html>
+
