@@ -46,8 +46,8 @@
     // 100ms振動 → 0ms休止 をループ
     const loop = () => {
       if (!vibrating) return;
-      navigator.vibrate(500);
-      setTimeout(loop, 200);
+      navigator.vibrate(1500);
+      setTimeout(loop, 1000);
     };
     loop();
   }
@@ -68,4 +68,5 @@
 
 </body>
 </html>
+
 
